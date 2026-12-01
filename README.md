@@ -33,11 +33,14 @@
 - Improving my programming and problem-solving skills.
 - Writing clear project documentation.
 
-- ## Projects spotlight
+## Projects Spotlight
 
 | Project | Description | Links |
 |---|---|---|
 | FreelancersMail | A private email platform developed with a collaborator, live at freelancersmail.com. | [Live Demo](https://freelancersmail.com) · Private source |
+| PhishCheck Mini | A Python and Flask prototype by Shadow Lab that flags common phishing warning signs in email and SMS. | [Portfolio](https://hafizaliakbar786.vercel.app/#work) |
+| Sudoku Studio | A Sudoku game with skill-based levels and two hints per puzzle. | [Play online](https://sudoku-studio-six.vercel.app/) · [Source code](https://github.com/hafizaliakbar786/sudoku-studio) |
+| LeaseCheck | A Team Innovators hackathon project that uses Gemini to flag potentially risky contract clauses and explain them in plain language. | [Hackathon submission](https://lablab.build/ai-hackathons/nativebuilder-build-without-limits/innovators/leasecheck) |
 
 ---
 
